@@ -1,0 +1,13 @@
+# iroh-relay v1.5.0 — Render (veya $PORT kullanan PaaS) yapılandırması
+# Dış HTTPS 443 / WSS sonlandırmasını platform yaptığı için [tls] bölümü eklenmez;
+# başlangıç betiği Render'ın atadığı $PORT değerini (varsayılan 10000) otomatik uygular.
+
+enable_relay = true
+http_bind_addr = "0.0.0.0:10000"
+enable_quic_addr_discovery = false
+enable_metrics = false
+
+# Parola koruması (önerilir):
+# Render -> Environment -> Environment Variables altında IROH_RELAY_ACCESS_TOKEN
+# tanımlarsanız parola dosyaya yazılmadan otomatik devreye girer.
+# access.shared_token = ["BURAYA-UZUN-RASTGELE-PAROLA"]
